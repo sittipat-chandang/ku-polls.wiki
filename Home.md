@@ -1,4 +1,4 @@
-# Welcome to KU Polls project wiki
+# Welcome to KU Polls wiki
 Here you will find various information about the project. This homepage will guide you to important or interesting pages within this wiki.
 
 ## What is KU Polls?
