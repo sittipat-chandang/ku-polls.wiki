@@ -9,5 +9,5 @@ We are well aware that there are many alternative polling applications. In parti
 
 ## Additional Information
 Check out these pages if you want to know more.
-* [Requirement](./requirement)
-* [Vision Statement](./Vision%20Statement)
+* [Requirement](./requirement) - The targets of this project.
+* [Vision Statement](./Vision%20Statement) - Our project vision.
