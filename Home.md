@@ -9,6 +9,5 @@ We are well aware that there are many alternative polling applications. In parti
 
 ## Additional Information
 Check out these pages for additional info.
-
-[Requirement](../../wiki/requirement)
-[Vision Statement](../../wiki/Vision%20Statement)
+* [Requirement](../../wiki/requirement)
+* [Vision Statement](../../wiki/Vision%20Statement)
