@@ -5,4 +5,4 @@ Here you will find various information about the project. This homepage will gui
 KU Polls is a web application for conducting polls within Kasetsart University.
 
 ## Why KU Polls
-WIP
+KU Polls offers a fast and stable way to create polls and collect poll results.
