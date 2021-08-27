@@ -8,6 +8,6 @@ As the name suggests, KU Polls is a web application for conducting polls within 
 We are well aware that there are many alternative polling applications. In particular, Google Forms and SurveyMonkey. Although these web applications would satisfy most use cases, they do have several issues. For Google Forms, the participants can not review their answers unless the poll creator enables response editing, which is very impractical. In addition, Google Forms does not have automatic poll closing system, the poll creators has to manually close down their polls. And for SurveyMonkey, the application places limits on polls that are created for free. This includes the number of poll choices and limited amount of response.
 
 ## Additional Information
-Check out these pages if you want to know more.
+Check out these pages if you want to learn more.
 * [Requirement](./requirement) - The targets of this project.
 * [Vision Statement](./Vision%20Statement) - Our project vision.
