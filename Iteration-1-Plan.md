@@ -4,7 +4,7 @@ The web application must be able to perform polling functions. This mainly inclu
 ## Requirement
 1. The web application can be used to create polls.
 2. The web application can receive users' answers.
-3. The web application can show the results of polls in their own designated result pages.
+3. The web application can show the results of polls, each in its own designated result pages.
 4. Display users' answers back to them whenever they decide to revisit.
 5. Users can edit their answer if they made a mistake.
 
