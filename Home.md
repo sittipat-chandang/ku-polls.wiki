@@ -11,4 +11,4 @@ We are well aware that there are many alternative polling applications. In parti
 Check out these pages if you want to learn more.
 * [Iteration 1 plan](./Iteration-1-Plan) - Plan for the first iteration.
 * [Requirements](./requirements) - The targets of this project.
-* [Vision Statement](./Vision%20Statement) - Our project vision.
+* [Vision Statement](./Vision%20Statement) - Project vision.
