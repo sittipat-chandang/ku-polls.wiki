@@ -10,5 +10,6 @@ The web application must be able to perform polling functions. This mainly inclu
 
 ## Acceptance Criteria
 1. All of the features above are implemented.
-2. Implemented features are stable and reliable.
-3. Said features are easy to comprehend and use.
+2. Implemented features are bug free.
+3. Implemented features are swift.
+4. Implemented features are easy to comprehend and use.
