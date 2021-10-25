@@ -2,10 +2,11 @@
 The web application has a user authentication and user authorization system.
 
 ## Requirement
-1. The web application has a user authentication system.
-2. The web application has a user authorization system.
-3. A user can only vote once. This means a poll must memorize voted accounts.
-4. Although a user can only vote once they can still edit their choice.
+1. The user can login with username and password.
+2. The user can logout.
+3. A new user can create a new account.
+4. A user can only vote once.
+5. Requires login in order to vote.
 
 ## Acceptance Criteria
 1. All of the features above are implemented.
