@@ -5,7 +5,7 @@ The web application has a user authentication and user authorization system.
 1. The user can login with username and password.
 2. The user can logout.
 3. A new user can create a new account.
-4. A user can only vote once.
+4. A user can only vote one choice.
 5. Requires login in order to vote.
 
 ## Acceptance Criteria
