@@ -7,7 +7,6 @@ The web application has a user authentication and user authorization system.
 3. A new user can create a new account.
 4. A user can only vote one choice.
 5. Requires login in order to vote.
-6. Implement logging system.
 
 ## Acceptance Criteria
 1. All of the features above are implemented.
