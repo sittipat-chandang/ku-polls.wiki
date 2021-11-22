@@ -1,5 +1,5 @@
 ## Goal
-The web application has a user authentication and user authorization system.
+The web application has a user authentication and user authorization system. This is too prevent users who are not logged in from swaying the votes. If a user is not logged in there is no way to tell that they've voted already or not.
 
 ## Requirement
 1. The user can login with username and password.
